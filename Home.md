@@ -6,3 +6,5 @@ Welcome to the Albert's (my) portfolio!
 
 [September 17th - 21st](https://github.com/Albert-Miao/Portfolios/wiki/September-17th-to-21st)
 
+[September 24th - 28th](https://github.com/Albert-Miao/Portfolios/wiki/September-24th-to-28th)
+
