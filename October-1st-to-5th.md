@@ -3,8 +3,14 @@ Today, my goal was to make sure each individual component was running properly. 
 
 I realize that I still haven't put any pictures of the actual exhibit, so here you go:
 
+[[images/2018-10-09-130752.jpg]]
+[[images/2018-10-09-130806.jpg]]
+[[images/2018-10-09-131107.jpg]]
+
 ## Tuesday:
 After making sure the conveyor and such ran well, I got my hands on the prototype counter to test as well.
+
+[[images/IMG_20181009_132139.jpg]]
 
 Unfortunately, the prototype counter did not work consistently immediately, which is I suppose why it was just a prototype. Basically, the mechanism would not "catch" properly, meaning the motor would rotate without rotating the ones digit, even when the motor was rotating in the right direction. I was told that this was because of the teeth on the gears being too worn. Gibson actually pointed out an area that was chipped clean off. I decided I would hold off on making the counter run consistently until the mechanical issues with it were resolved, and instead made all the motors on the machine perform their operations sequentially.
 
