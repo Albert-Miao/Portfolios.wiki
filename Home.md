@@ -10,3 +10,5 @@ Welcome to the Albert's (my) portfolio!
 
 [October 1st - 5th](https://github.com/Albert-Miao/Portfolios/wiki/October-1st-to-5th)
 
+[October 29th - November 2nd](https://github.com/Albert-Miao/Portfolios/wiki/October-29th-to-November-2nd)
+
