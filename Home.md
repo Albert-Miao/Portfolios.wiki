@@ -15,3 +15,5 @@ Welcome to Albert's (my) portfolio!
 [Week 12: November 5th - 9th](https://github.com/Albert-Miao/Portfolios/wiki/Week-12:-November-5th-to-9th)
 
 [Week 13: November 12th - 16th](https://github.com/Albert-Miao/Portfolios/wiki/Week-13:-November-12th-to-16th)
+
+[Week 14: November 19th - 23th](https://github.com/Albert-Miao/Portfolios/wiki/Week-14:-November-19th-to-November-23rd-(Thanksgiving-Break!))
