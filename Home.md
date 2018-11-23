@@ -13,3 +13,5 @@ Welcome to Albert's (my) portfolio!
 [Week 11: October 29th - November 2nd](https://github.com/Albert-Miao/Portfolios/wiki/October-29th-to-November-2nd)
 
 [Week 12: November 5th - 9th](https://github.com/Albert-Miao/Portfolios/wiki/Week-12:-November-5th-to-9th)
+
+[Week 12: November 12th - 16th](https://github.com/Albert-Miao/Portfolios/wiki/Week-13:-November-12th---16th)
