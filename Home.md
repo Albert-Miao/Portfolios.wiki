@@ -1,16 +1,16 @@
 Welcome to Albert's (my) portfolio!
 
-[Week 03: September 4th - 7th](https://github.com/Albert-Miao/Portfolios/wiki/September-4th-to-7th)
+[Week 03: September 4th - 7th](https://github.com/Albert-Miao/Portfolios/wiki/Week-03:-September-4th-to-7th)
 
-[Week 04: September 10th - 14th](https://github.com/Albert-Miao/Portfolios/wiki/September-10th-to-14th)
+[Week 04: September 10th - 14th](https://github.com/Albert-Miao/Portfolios/wiki/Week-04:-September-10th-to-14th)
 
-[Week 05: September 17th - 21st](https://github.com/Albert-Miao/Portfolios/wiki/September-17th-to-21st)
+[Week 05: September 17th - 21st](https://github.com/Albert-Miao/Portfolios/wiki/Week-05:-September-17th-to-21st)
 
-[Week 06: September 24th - 28th](https://github.com/Albert-Miao/Portfolios/wiki/September-24th-to-28th)
+[Week 06: September 24th - 28th](https://github.com/Albert-Miao/Portfolios/wiki/Week-06:-September-24th-to-28th)
 
-[Week 07: October 1st - 5th](https://github.com/Albert-Miao/Portfolios/wiki/October-1st-to-5th)
+[Week 07: October 1st - 5th](https://github.com/Albert-Miao/Portfolios/wiki/Week-07:-October-1st-to-5th)
 
-[Week 11: October 29th - November 2nd](https://github.com/Albert-Miao/Portfolios/wiki/October-29th-to-November-2nd)
+[Week 11: October 29th - November 2nd](https://github.com/Albert-Miao/Portfolios/wiki/Week-11:-October-29th-to-November-2nd)
 
 [Week 12: November 5th - 9th](https://github.com/Albert-Miao/Portfolios/wiki/Week-12:-November-5th-to-9th)
 
