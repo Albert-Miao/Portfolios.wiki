@@ -10,3 +10,9 @@ Right now, the solution is just to make the holes slightly wider. It's a simple 
 
 ## Wednesday:
 Today was the day we left for the Fall Field Trip, and it's hard to imagine things going more wrong. Due to a lack of wisdom on our part, the OCW crew ran the machine and enabled the generator when the light bulb was not plugged in. Now, since there was no resistance on the electrical system, the generator didn't need to release any current and spun freely, resulting in the weight plummeting to the ground. Fortunately, Mr. Gibson stopped the machine before the weight hit the ground, but all of our electrical parts were burned out, including the Cypress I had worked so hard on. Of course, this happened one hour before we left for the Fall Field Trip, so we weren't exactly to run a full repair. We decided to just forget about it for the moment, since there was nothing we could do. Hopefully, the Fall Field Trip will take my mind off of this tragedy.
+
+## Thursday:
+Absent!
+
+## Friday:
+Absent!
