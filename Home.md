@@ -10,6 +10,8 @@ Welcome to Albert's (my) portfolio!
 
 [Week 07: October 1st - 5th](https://github.com/Albert-Miao/Portfolios/wiki/Week-07:-October-1st-to-5th)
 
+[Week 10: October 22nd - 26th](https://github.com/Albert-Miao/Portfolios/wiki/Week-10:-October-22nd-to-26th)
+
 [Week 11: October 29th - November 2nd](https://github.com/Albert-Miao/Portfolios/wiki/Week-11:-October-29th-to-November-2nd)
 
 [Week 12: November 5th - 9th](https://github.com/Albert-Miao/Portfolios/wiki/Week-12:-November-5th-to-9th)
