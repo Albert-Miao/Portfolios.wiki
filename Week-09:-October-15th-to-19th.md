@@ -8,3 +8,11 @@ I didn't come to school this morning and slept _heavily_. When I did come in, I 
 
 ## Wednesday:
 Today I talked to Mr. Gibson and found out that the worm gear's ratio. Using that, I was able to figure out the amount the gear needed to rotate, and thus the number of steps the motor needed to spin. However, when testing this value, the motor just made an extraordinarily loud noise to the annoyance of the programming team. I tried testing it using the power plank, and decided to change the microstepping to 4 from 1. This didn't seem to solve it either.
+
+## Thursday:
+I suddenly remembered that the motor had a gearbox on the front of it, meaning the amount the motor rotates doesn't actually translate from how many steps I tell the motor to run. I cornered Mr. Gibson and found out that the gearbox was a whopping 51:1! Quickly changing the number of steps from 57 to 730, I managed to get the Mint Loader to function, although the amount it rotated still seemed too little. I chalked it up to my imagination, and implemented the Mint Loader into the rest of my program.
+
+## Friday:
+Today I realized I was an absolute fool. I had been changing the microstepping within my code assuming that it was only a software feature, when I was informed that in fact, I had to perform hardware changes to match every change I made to the micro stepping.
+
+Fortunately, since all of the hardware was plugged in today, I was able to run complete tests of my code for the very first time. I am proud to say it worked beautifully! It seems to me that all remains to do is to connect the generator to the machine, and it is good to go programming wise.
