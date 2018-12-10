@@ -13,3 +13,6 @@ After doing making these changes, I tested the custom circuit board and discover
 
 ## Thursday:
 The last day before leaving to Exploratorium! Today, the stepper driver for the Ball Pump arrived, and I immediately installed it. However, as I alluded to yesterday, I am really not great at electronics and ended up plugging it in backward. Again, Mr. Harlow had to help me realize my mistake. The good news is that, after that blunder, the whole machine worked! The remainder of the day was spent repairing smaller issues. Although the counter isn't currently working, and the generator isn't hooked up to the rest of the machine, I'm pretty proud of what we, as a team, have accomplished over these past few months. I'm looking forward to SF!
+
+## Friday: 
+SF!
