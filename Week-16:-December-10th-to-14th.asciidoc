@@ -4,7 +4,7 @@ Today was the first day we started doing presentations to the juniors, so I did 
 ## Tuesday, December 11th
 I managed to get the Arduino to send parameters to the other, so I started trying to get the commands to be sent from the computer to the master Arduino, which would then be sent to the slave. While mostly just for fun, it proved that there were many issues with debugging code while running Master-Slave code since Serial is already used by it and causes issues when printing debug statements. I ended up marking which locations were able to send debug messages, and fixed some the issues that I was having while printing those statements.
 
-[[images/master_output.jpg]]
+[[images/master_slave.jpg]]
 
 ## Wednesday, December 12th
 Today, I spent the morning leading kindergartners from Laguna Blanca through the Engineering Academy, which was absolutely adorable. They could not comprehend anything that was happening and were just overjoyed to talk with us. Leading through the EA became something of a game. I would have to figure out the funnest way to present the complicated exhibits they were looking at. After that presentation, in the afternoon, I started working finding out exactly what was the optimal power output of the generator we would be using. Mr. Harlow recommended that I use high-power resistors to connect to the generator, and gave me four 6-ohm resistors that could withstand 50 watts. 
