@@ -27,5 +27,3 @@ Welcome to Albert's (my) portfolio!
 [Week 14: November 26th - 30th](https://github.com/Albert-Miao/Portfolios/wiki/Week-14:-November-26th-to-30th)
 
 [Week 15: December 3rd - 7th; Synopsis of Presentation](https://github.com/Albert-Miao/Portfolios/wiki/Week-15:-December-3rd-to-7th,-Synopsis-of-Presentation)
-
-[Week 16: December 10th - 14th](https://github.com/Albert-Miao/Portfolios/wiki/Week-16:-December-10th-to-14th)
