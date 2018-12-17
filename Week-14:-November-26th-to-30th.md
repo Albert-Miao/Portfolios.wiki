@@ -4,9 +4,13 @@ I didn't get a whole lot of work done today, since there really wasn't a whole l
 ## Tuesday, November 27th:
 Today I started work on the LEDs that would be wrapped around the One Calorie Workout. Since I didn't have access to the actual hardware, I just started to familiarize myself with some coils Mr. Harlow found for me. I would be using Neopixels, which are essentially connected LED lights, each holding microchips. This allows the Arduino to modulate the LEDs with ease, meaning one can program smoothly transitioning lights without much processing strain on the Arduino. The plan is to attach these lights to the extra power coming from the generator. After a little trouble shooting, I got some fancy lights to appear!
 
+[[images/fancy_lights.jpg]]
+
 ## Wednesday, November 28th:
 In order for the lights to run, I need to attach a second Arduino to the electrical panel. This is because the first Arduino has already dedicated most of its processing power, and any more would cause the steppers to freeze. However, this means that I'll have to figure out how exactly to slave an Arduino to another.
 After talking with Kenny, I was directed to the Carousel of Physics libraries, where I located SerialMaster, SerialSlave, and SerialDebug. I also managed to find examples of their implementation through the Project and Section managers. Then, I retrieved a crossed-over CAT5 cable and connected the two Arduino's RS485 ports, which they will use to communicate over.
+
+[[images/master_slave.jpg]]
 
 ## Thursday, November 29th:
 I started work on getting the Arduinos to actually communicate with each other by reading through the sample code and essentially copying it over for our use. I decided not to just copy paste the code because a) it most likely would not work off the bat, since the Project and Section managers were not made to only communicate with each other, and b) I want to get an understanding from the ground up, since there are definitely going to be issues anyway and I'll have to figure out how to resolve them. As expected, the code did most certainly did not work. After talking with Nathan about this, he advised that I look at his past  code to see how to go about debugging it, but no luck.
