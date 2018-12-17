@@ -13,6 +13,7 @@ Today, I spent the morning leading kindergartners from Laguna Blanca through the
 After giving the junior presentations, I started clamping the resistors to a thick plate of aluminum to act as a heat sink, and then soldered them such that there were two sets of two resistors in series, that were then soldered in parallel, giving a total resistance of 6 ohms. Since the junior presentations were during second, and I left during sixth today, I did not accomplish much more.
 
 [[images/clamp_resistor.jpg]]
+
 [[images/heatsink_fan.jpg]]
 
 ## Friday, December 14th
