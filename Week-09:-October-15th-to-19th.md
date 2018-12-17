@@ -17,6 +17,6 @@ I suddenly remembered that the motor had a gearbox on the front of it, meaning t
 ## Friday:
 Today I realized I was an absolute fool. I had been changing the microstepping within my code assuming that it was only a software feature, when I was informed that in fact, I had to perform hardware changes to match every change I made to the micro stepping.
 
-[[images/microstepping.jpg]]
+[[images/microsteps.jpg]]
 
 Fortunately, since all of the hardware was plugged in today, I was able to run complete tests of my code for the very first time. I am proud to say it worked beautifully! It seems to me that all remains to do is to connect the generator to the machine, and it is good to go programming wise.
