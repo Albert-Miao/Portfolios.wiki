@@ -1,7 +1,7 @@
 ## Monday:
 Unfortunately, I haven't gotten a chance to run a full routine of the code, as the ball pump wasn't installed last Friday, and the disc was taken out today. I did start working on the third step of the program, which was to reset the machine after dispensing the mints. To do so, I started testing the Mint Loader.
 
-[[images/mint_loader]]
+[[images/mint_loader.jpg]]
 
 The Mint Loader consists of a long worm gear, which lifts a small platform holding hundreds of mints. Since the Mint Sorter needs to dispense two mints every cycle, and there needs to be a consistent amount of mints on the Mint Sorter disc, the Mint Loader needs to raise the platform the volume of two mints every cycle, such as to put two mints in the disc every cycle. In reality, the Mint Loader won't distribute two mints every single time, but rather cause an avalanche of mints every twenty cycles or so of mints to refill the disc. In order to get the Loader functional, I needed to measure the volume of two mints, and convert that into how many steps the stepper motor should rotate.
 
@@ -16,5 +16,7 @@ I suddenly remembered that the motor had a gearbox on the front of it, meaning t
 
 ## Friday:
 Today I realized I was an absolute fool. I had been changing the microstepping within my code assuming that it was only a software feature, when I was informed that in fact, I had to perform hardware changes to match every change I made to the micro stepping.
+
+[[images/microstepping.jpg]]
 
 Fortunately, since all of the hardware was plugged in today, I was able to run complete tests of my code for the very first time. I am proud to say it worked beautifully! It seems to me that all remains to do is to connect the generator to the machine, and it is good to go programming wise.
