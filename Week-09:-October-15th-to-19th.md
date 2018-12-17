@@ -1,7 +1,7 @@
 ## Monday:
 Unfortunately, I haven't gotten a chance to run a full routine of the code, as the ball pump wasn't installed last Friday, and the disc was taken out today. I did start working on the third step of the program, which was to reset the machine after dispensing the mints. To do so, I started testing the Mint Loader.
 
-[[images/mint_loader.jpg]]
+[[images/mint_loader]]
 
 The Mint Loader consists of a long worm gear, which lifts a small platform holding hundreds of mints. Since the Mint Sorter needs to dispense two mints every cycle, and there needs to be a consistent amount of mints on the Mint Sorter disc, the Mint Loader needs to raise the platform the volume of two mints every cycle, such as to put two mints in the disc every cycle. In reality, the Mint Loader won't distribute two mints every single time, but rather cause an avalanche of mints every twenty cycles or so of mints to refill the disc. In order to get the Loader functional, I needed to measure the volume of two mints, and convert that into how many steps the stepper motor should rotate.
 
