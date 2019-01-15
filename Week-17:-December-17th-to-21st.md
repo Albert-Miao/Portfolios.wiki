@@ -11,4 +11,6 @@ Today, Theo and I started recording the positions of the wires and their connect
 ## Wednesday, December 19th: Absent!
 
 ## Thursday, December 20th: Absent!
+
+## Friday, December 21st: Absent!
 Or at least, I should have been. I had come down with a terrible cough and couldn't really speak without falling into a fit of spasms. But today was the last day before Winter Break, and I wanted to get some pictures for the MIT Maker Portfolio, as well as participate in the Secret Santa, so I couldn't help coming. I actually ended up staying for the morning, first through fourth period, not technically skipping class since, on the record, I was absent. I worked on resoldering the LED strips since I had told Taylor the wrong instructions, and left a note about the proper way to do it.
