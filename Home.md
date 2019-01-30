@@ -30,4 +30,4 @@ Welcome to Albert's (my) portfolio!
 
 [Week 16: December 10th - 14th](https://github.com/Albert-Miao/Portfolios/wiki/Week-16:-December-10th-to-14th)
 
-[Week 17: October 17th - 21st](https://github.com/Albert-Miao/Portfolios/wiki/Week-17:-December-17th-to-21st)
+[Week 17: December 17th - 21st](https://github.com/Albert-Miao/Portfolios/wiki/Week-17:-December-17th-to-21st)
