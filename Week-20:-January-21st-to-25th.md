@@ -1,0 +1,18 @@
+## Monday:
+Today was the first day of the new semester, and Theo and I were still in the middle of reorganizing all of the wires. This was an expedition that started a couple weeks ago, and involved re-soldering the wires to the correct lengths, such that they can travel around up to the back panel of the exhibit. We were still working on connecting the wires that led from the mint loader and mint sorter, which had to travel the farthest. In addition, since the voltage regulators we purchased for the spotlights did not function, I soldered two voltage dividers into the spotlights in order to lower the potential difference through the spotlights from 18 volts to 3. However, not much interesting happened, as all we were doing was rather menial.
+
+## Tuesday:
+Continuing what happened yesterday, Theo and I kept on soldering, labeling the components that connected to the main Arduino. I also, taking into account the new wiring for the lighting that would be connected to the slave Arduino, updated the wiring diagram to include the lighting expansion. I also discussed with Mr. Gibson for a short bit on how many lights would actually be added to the machine. He said that he actually didn't know for sure, except that there would be at least five, including the two spotlights, the two front panels, and the flashing lights for the hands. Considering that we have 16 slots for lighting expansions, and 8 more on the main and slave Arduinos, I think we're covered.
+
+## Wednesday:
+Today, aside from doing our regular soldering, I worked with Taylor to solder the lights attached to hands below the mint dispenser. Aside from a couple of hiccups (the black wire is power and each of the colored wires are ground: what?) I showed Taylor the cleanest way to do it, and we eventually hooked up the lights to the expansion.
+
+At that point, the minimum amount of wires were shortened such that the machine could be run. Leaving the rest to Theo, I started working powering the exhibit once more, and after immediately fixing a silly mistake I made (didn't connect the power...), it was satisfying to the watch the guy run.
+
+Unfortunately, the exhibit wasn't perfect. There were, specifically, a couple of errors. For one, the ball pump was completely nonfunctional, not responding to even the ball pump test code. The mint sensor didn't work either, so the mints would pile up in the machine. Setting out to fix this second problem, I came across an interesting error: the voltage coming out of the sensor was completely nonsensical. I found out that the Cypress was outputting a voltage of 2.6, and 1.9 when the sensor was plugged in. This doesn't make sense at all, so I set about making a new Cypress.
+
+## Thursday:
+So I started making a new Cypress attachment for the Arduino AMIB , which was rather annoying since this was the third time it needed to be made. Fortunately, instead of taking 2 weeks like last time, thanks to my improved soldering skills and spending almost twice as long in the EA each day, I was able to complete most of it today! All that remains to be done is wire wrapping the Cypress to the header pins.
+
+## Friday:
+So, it turns out the Cypress was not the issue. Even though the previous Cypress was indeed broken (it would not turn on when plugged into the computer), the new Cypress hardware would still output only 2.6 volts. Plugging it into another AMIB resolved the problem, which means that the AMIB we have on the OCW is actually broken. This is incredibly odd, as all other components of the hardware work: the Arduino, the steppers, and the servos are all fine. Regardless, we replaced the AMIB, and the mint sensor works once more.
