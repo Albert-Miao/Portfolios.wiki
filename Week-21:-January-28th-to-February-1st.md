@@ -1,0 +1,5 @@
+## Monday:
+Today, I started writing code to test the lights hooked up to the high-current ports on the One Calorie Workout. This test was as easy a digitalWrite(15, HIGH), although I did have to look at the schematics to find out exactly what ports to write to. The way the ports are currently structured, each port will have control over half of a loop of lights, each light alternating with a light from another port, such that when the ports alternate flashes, the lights looped around the front of the One Calorie Workout flash back and forth to imitate motion. I also reimplemented the Ball Pump code into the rest of the program.
+
+## Tuesday: 
+I started working on the master-slave code that will control the lighting system of the One Calorie Workout. This is where I would begin implementing the code I was working on before, the portion involving the NeoPixel work I had done.
