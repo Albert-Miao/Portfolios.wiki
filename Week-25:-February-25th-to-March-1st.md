@@ -11,7 +11,7 @@ I started importing the functions I had put into tools into GGMotors so that I c
 ## Wednesday:
 Today I did some research into potential libraries that will help record information about each individual file. In its raw form, an xml file looks like this.
 
-[[images/Screenshot from 2019-03-05 22-21-15.png]
+[[images/Screenshot from 2019-03-05 22-21-15.png]]
  
 So quickly I came up with some code that would scan the xml file for the path information, and used the library svg.path to convert the resulting string into a path object that I can further mess with! The resulting object can split the path into the individual move, curve, and line objects that I can divide into points, that I can then feed into the machine!
 
