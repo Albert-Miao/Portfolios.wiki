@@ -15,5 +15,5 @@ So quickly I came up with some code that would scan the xml file for the path in
 I finished up the velocity pid loop I was working on, but since I plan on having the motors target a large series of setpoints, the velocity needs to be updated based on the distance from its ideal position, so I had the code generate a series of target setpoints, so that the motors could update their velocity based on how much off they are.
 
 ## Friday:
-I'm finished with the position pid, but now it just comes down to fine-tuning variables. Unfortunately, judging by how much the motors jitter when they run, it doesn't look they'll achieve the accuracy that I want. 
+I'm finished with the position pid, but now it just comes down to fine-tuning variables. Unfortunately, judging by how much the motors jitter when they run, it doesn't look they'll achieve the accuracy that I want. I've been trying to think about other methods of running it, but it doesn't seem like there would be a better method. I think I'll try to optimize the constants before trying anything else. I had to leave early today, as I had to work on Mock Trial preparations.
 
