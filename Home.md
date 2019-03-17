@@ -34,6 +34,8 @@ Welcome to Albert's (my) portfolio!
 
 [Week 20: January 21st - 25th](https://github.com/Albert-Miao/Portfolios/wiki/Week-20:-January-21st-to-25th)
 
+[Week 21: January 28th - February 1st](https://github.com/Albert-Miao/Portfolios/wiki/Week-21:-January-28th-to-February-1st)
+
 [Week 23: February 11th - 14th](https://github.com/Albert-Miao/Portfolios/wiki/Week-23:-February-11th-to-14th)
 
 [Week 24: February 18th - 22nd](https://github.com/Albert-Miao/Portfolios/wiki/Week-24:-February-18th-to-22nd)
