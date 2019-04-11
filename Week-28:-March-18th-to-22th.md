@@ -47,8 +47,11 @@ Then, it's just a matter of implementing the coordinates. Since the resolution o
 Today I worked on improving the system, and in order to do so, I started collecting a bunch of sample images to play with. I collected a wide variety of images, and found that the program would (kind of obviously) work best with line art. I thus narrowed my sample images to these:
 
 [[images/closed_eyes.svg]]
+
 [[images/dragon.svg]]
+
 [[images/elephant.svg]]
+
 [[images/turned_away.svg]]
 
 I also took a note from Kenny and had the program have two separate functions, one to build the coordinate arrays and one to actually draw them. This shortened the time it took to draw them significantly, since the majority of the waiting time came from waiting for the pi to calculate the drawings.
