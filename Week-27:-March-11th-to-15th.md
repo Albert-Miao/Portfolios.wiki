@@ -1,0 +1,24 @@
+## Monday:
+After spending the weekend at a robotics tournament, I was a little tuckered out today, but got to work quickly. Quickly, I was able to place the washer under the compartment that I had disassembled yesterday, and took the opportunity to attach the stepper motors that controlled the sharpie-picking-up mechanism to the moving component. 
+
+The first thing I noticed was the severe limitation in range that the machine now had. The mechanism that holds the pen juts out from the section that slides along the rails, meaning that vertical movement is now severely limited; I'd be surprised if it could travel over 6 inches, which is a really limited drawing space.
+
+I also started soldering the wires that would extend from the motors to the SlushEngine, so that I could finally control the actual mechanism that raises and lowers the pen.
+
+## Tuesday:
+Today I hooked up the wires that I had soldered and started to work on being able to convert a .svg file into commands for the machine. Really quickly I was able to find svg.path and covert the xml of an svg into an array of Path objects. I then worked on determining the easiest way to grab the points necessary each segment of each path. I decided that the best way to do it would be to iterate through each segment, and preload the points from each segment, then iterate through this array and moving the motors along it. This is opposed to dynamically reading each point, as that would surely slow computation down.
+
+This process was made more difficult by the fact referencing a certain point along a segment was based on the segment's length rather than a uniform metric. For example, to grab the midpoint of a segment, you had to call seg.point(0.5). This meant that in order for the machine to travel at a continuous speed, I had to measure the proportion that each step of the motor was for each segment. Since calculating each segment's length took a long time, the program took way longer to draw something than I was satisfied with. I resolved to move on to the more pressing issue of getting the code to run on the pi before optimizing the code, since at that point I would know the limits of the hardware it would be running on.
+
+## Wednesday:
+As stated before, today I started to work on running the program on the pi. Before that, I wanted to make sure that the raising and lowering of the stepper was functional, which of course it wasn't. This problem annoyed me all day, since I couldn't get the motor to spin quickly enough to raise and lower the pen at an okay speed. Of course, this would've been solved much faster if I had just spent more time looking at the stepper documentation, and I soon found out from Mr. Harlow that aside from a speed setting on the stepper, there was also a max speed setting. I had to leave early today to attend a math competition, but I feel enough progress was made.
+
+## Thursday:
+Today was incredibly frustrating. After testing the different heights that the stepper would raise and lower to and finding an upper and lower limit I was satisfied with, I started working on transferring all my old code onto the pi. However, since the odrivetool software on the pi was outdated, I needed to update it.
+
+This simplest of tasks, of course, sent me into a downward spiral of despair. Turns out there some issues getting my pi to connect to the wifi, which left me unable to download the software. I could have downloaded the necessary hex file on my computer and transferred it, but that doesn't really solve the more pressing problem of being unable to connect to wifi. I've tried a multitude of things, even calling in Blake to come help out, but no luck. Eventually I got so out of it that, in trying the potential solution of fixing some ifupdown package, I uninstalled the necessary wifi tools, only to realize that I needed wifi to reinstall them. I resigned to having Paul help out the next day, since he was good with this sort of thing.
+
+## Friday:
+Turns out for some reason my pi would set the default connection for address requests to be the computer that was connected to the pi, and since the computer obviously can't just send it the information it needs, the pi gets confused. After the quick fix of just deleting the default connection, my pi worked wonderfully.
+
+I transferred the files over to the pi, and that's when my biggest fear happened: the pi was unable to run the code that my computer had performed, due to its incredibly slow computing speed. The pi would go through cycles incredibly slowly, meaning the pen would often fly out of position before the pi could correct it. I sighed, and tried a couple of code optimizations, but still no luck. I realized that I would have to either try to optimize the code further, or make some hardware changes that prevented jitter in the machine.
