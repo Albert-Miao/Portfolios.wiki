@@ -1,6 +1,11 @@
+In high school, I was a part of the DPEA, an organization focused on promoting STEM education for youths by leading a four-year course in manufacturing, design, electrical engineering, and programming. Students in their senior year then design exhibits to shipped to major science museums around the US, such as the Exploratorium, in order to inspire younger kids to pursue an interest in STEM.
+
+My first exhibit was the One Calorie Workout, my role being the programmer and electrical engineer.
+I worked on this project for four and a half months, starting September my senior year of high school.
+
 [OCW Portfolio](https://www.youtube.com/watch?v=y7_jRLwYJgo&feature=youtu.be)
 
-After working on the One Calorie Workout, I started working on my next project: the Gantry Game.
+After working on the One Calorie Workout in February, I started working on my next project, the Gantry Game, alongside it.
 
 The Gantry Game basically functions as a 2D printer: by moving around a central chassis, holding a sharpie, along the xy plane, the machine can make incredibly detailed sharpie art.
 
