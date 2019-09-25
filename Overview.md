@@ -9,7 +9,7 @@ After working on the One Calorie Workout in February, I started working on my ne
 
 The Gantry Game basically functions as a 2D printer: by moving around a central chassis, holding a sharpie, along the xy plane, the machine can make incredibly detailed sharpie art.
 
-[[images/20190320_124959.jpg]]
+[[images/rose.jpg]]
 
 The machine runs off a Raspberry Pi, controlling four brushless motors and one stepper motor using two ODrive motor controllers and one SlushEngine controller. The chassis rests on a horizontal rail and moves left and right through one brushless motor, while the horizontal rail itself moves vertically using two brushless motors. On the chassis, the fourth brushless motor raises and lowers the pen, while the stepper controls a collet system that grabs onto the pens.
 
@@ -27,6 +27,6 @@ I ended up deciding to have the machine move through a series of setpoints that 
 
 In order to have an svg that will work with the conversion to coordinates code, I used a public repo titled color_trace_multi.py that allowed me to bitmap trace an image according to a specific palette of colors, specifically the colors of the sharpies in the machine. This means that I can take any image that I want, and have it be converted into something the machine can draw.
 
-[[images/zelda.jpg]]
+[[images/drawings.jpg]]
 
 This exhibit was taken to Maker Faire and presented in our local DPEA showcase in May. Wherever the machine went, the children loved being able to draw with the machine, and the adults in the crowd were thoroughly impressed with not only how the machine was able to draw any image, but how it could identify the specific lines that were required to trace the image. While there is still some work that needs to be done on the machine, namely some prettying up of the UI, I'm confident that the Gantry Game will continue to impress many others.
