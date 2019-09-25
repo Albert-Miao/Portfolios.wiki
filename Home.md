@@ -1,6 +1,6 @@
 Welcome to Albert's (my) portfolio!
 
-[Overview](https://github.com/Albert-Miao/Portfolios/wiki/SUMMARY-OF-PORTFOLIO)
+[Overview](https://github.com/Albert-Miao/Portfolios/wiki/Overview)
 
 [Week 03: September 4th - 7th](https://github.com/Albert-Miao/Portfolios/wiki/Week-03:-September-4th-to-7th)
 
